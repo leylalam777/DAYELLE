@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="DAYELLE — Your little space for everyday life.">
+  <title>DAYELLE — Your little space for everyday life.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .welcome-layer[hidden]{display:none}
+    :root{--bg:#fbfaff;--surface:#ffffff;--ink:#383140;--muted:#7e7489;--line:#e9e3ef;--accent:#9d82bd;--accent-soft:#eee7f7;--lav:#e5d9f1;--sage:#e1eadf;--cream:#f4eefd;--shadow:0 12px 32px rgba(76,57,96,.09)}
+    [data-theme=dark]{--bg:#1f1a26;--surface:#2b2433;--ink:#f7f1fa;--muted:#c8bdcf;--line:#403548;--accent:#d0b9e7;--accent-soft:#473753;--lav:#3d324a;--sage:#34433a;--cream:#403347;--shadow:0 12px 32px rgba(0,0,0,.27)}
+    .hero{background:linear-gradient(125deg,#f4eefe,#e4d8f1)}
+    .welcome-layer{background:linear-gradient(135deg,#ede4f6,#dcd0ec,#f8f4fc)}
+  </style>
+</head>
+<body>
+  <div id="onboarding" class="welcome-layer" hidden><section class="welcome-card"><span class="eyebrow">A quiet corner, just for you</span><h1>Welcome to DAYELLE</h1><p>Your little space for everyday life.</p><form id="welcome-form"><label>What should we call you?<input id="welcome-name" required maxlength="40" placeholder="Your first name" autocomplete="given-name"></label><button class="primary" type="submit">Make it mine <span>→</span></button></form></section></div>
+  <aside class="sidebar"><a class="brand" href="#dashboard" aria-label="DAYELLE home"><i>✦</i><span>DAYELLE<small>everyday, softly</small></span></a><nav id="main-nav" aria-label="Main navigation"></nav><button class="sidebar-settings nav-item" data-page="settings">⚙ <span>Settings</span></button></aside>
+  <main><header class="topbar"><button id="menu-toggle" class="icon-button mobile-only" aria-label="Open menu">☰</button><div class="mobile-brand">DAYELLE</div><div class="top-actions"><button id="theme-toggle" class="icon-button" aria-label="Toggle colour theme">◐</button><button id="profile-button" class="avatar" aria-label="Open settings">D</button></div></header><div id="page-content"></div></main>
+  <button id="quick-add" class="quick-add" aria-label="Quick add">+</button><div id="quick-menu" class="quick-menu" hidden></div>
+  <nav class="bottom-nav" aria-label="Mobile navigation"><button data-page="dashboard">⌂<span>Home</span></button><button data-page="journal">▤<span>Journal</span></button><button data-quick>＋<span>Add</span></button><button data-page="calendar">□<span>Calendar</span></button><button data-page="settings">•••<span>More</span></button></nav>
+  <div id="modal-root"></div><div id="toast-region" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body></html>
